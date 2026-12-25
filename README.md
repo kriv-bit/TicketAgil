@@ -43,7 +43,7 @@ Equipos de soporte se encuentran con:
   - qué temas son más frecuentes,
   - qué severidad tienen los problemas.
 
-**TicketSense** permite:
+**TicketAgil** permite:
 
 - Ver rápido de qué trata un ticket (resumen IA).
 - Entender categoría y severidad.
